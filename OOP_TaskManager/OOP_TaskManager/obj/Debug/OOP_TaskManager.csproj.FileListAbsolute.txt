@@ -1,0 +1,7 @@
+C:\Users\Laptop Syria\Desktop\OOP_TaskManager\OOP_TaskManager\bin\Debug\OOP_TaskManager.exe.config
+C:\Users\Laptop Syria\Desktop\OOP_TaskManager\OOP_TaskManager\bin\Debug\OOP_TaskManager.exe
+C:\Users\Laptop Syria\Desktop\OOP_TaskManager\OOP_TaskManager\bin\Debug\OOP_TaskManager.pdb
+C:\Users\Laptop Syria\Desktop\OOP_TaskManager\OOP_TaskManager\obj\Debug\OOP_TaskManager.csprojAssemblyReference.cache
+C:\Users\Laptop Syria\Desktop\OOP_TaskManager\OOP_TaskManager\obj\Debug\OOP_TaskManager.csproj.CoreCompileInputs.cache
+C:\Users\Laptop Syria\Desktop\OOP_TaskManager\OOP_TaskManager\obj\Debug\OOP_TaskManager.exe
+C:\Users\Laptop Syria\Desktop\OOP_TaskManager\OOP_TaskManager\obj\Debug\OOP_TaskManager.pdb
